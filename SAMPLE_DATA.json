@@ -1,0 +1,260 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "sui_address": "0x1234567890abcdef1234567890abcdef12345678",
+      "display_name": "Loremaster",
+      "avatar_url": "https://avatars.readyplayerme.com/user001.png",
+      "created_at": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "user-002",
+      "sui_address": "0xabcdef1234567890abcdef1234567890abcdef12",
+      "display_name": "CryptoCreative",
+      "avatar_url": "https://avatars.readyplayerme.com/user002.png",
+      "created_at": "2024-01-16T14:20:00Z"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc-001",
+      "creator_id": "user-001",
+      "name": "Eldoria",
+      "description": "Ancient elf mage with cryptic knowledge of forgotten worlds",
+      "avatar_url": "https://avatars.readyplayerme.com/eldoria.glb",
+      "animation_urls": [
+        "https://mixamo.com/api/animations/idle-01.fbx",
+        "https://mixamo.com/api/animations/talk-01.fbx"
+      ],
+      "personality": {
+        "friendly": 65,
+        "chatty": 70,
+        "genius": 95
+      },
+      "world_sense": ["News Junkie", "Crypto Whisperer"],
+      "secrets": "Knows the location of the lost library of Alexandria",
+      "sui_object_id": "0x1234567890abcdef1234567890abcdef12345678",
+      "wallet_address": "0x1234567890abcdef1234567890abcdef12345678",
+      "transaction_digest": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+      "marketplace_price": 0.05,
+      "is_listed": true,
+      "interaction_count": 342,
+      "created_at": "2024-01-20T08:15:00Z",
+      "mint_timestamp": "2024-01-20T08:15:00Z"
+    },
+    {
+      "id": "npc-002",
+      "creator_id": "user-002",
+      "name": "Zyx",
+      "description": "Cyberpunk AI with an impenetrable poker face",
+      "avatar_url": "https://avatars.readyplayerme.com/zyx.glb",
+      "animation_urls": [
+        "https://mixamo.com/api/animations/idle-02.fbx",
+        "https://mixamo.com/api/animations/gesture-01.fbx"
+      ],
+      "personality": {
+        "friendly": 30,
+        "chatty": 40,
+        "genius": 88
+      },
+      "world_sense": ["Crypto Whisperer"],
+      "secrets": "Remembers every blockchain transaction ever executed",
+      "sui_object_id": "0xabcdef1234567890abcdef1234567890abcdef12",
+      "wallet_address": "0xabcdef1234567890abcdef1234567890abcdef12",
+      "transaction_digest": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef",
+      "marketplace_price": null,
+      "is_listed": false,
+      "interaction_count": 156,
+      "created_at": "2024-01-21T11:45:00Z",
+      "mint_timestamp": "2024-01-21T11:45:00Z"
+    },
+    {
+      "id": "npc-003",
+      "creator_id": "user-001",
+      "name": "Torvin",
+      "description": "Friendly dwarf blacksmith with endless stories",
+      "avatar_url": "https://avatars.readyplayerme.com/torvin.glb",
+      "animation_urls": [
+        "https://mixamo.com/api/animations/idle-03.fbx",
+        "https://mixamo.com/api/animations/laugh-01.fbx"
+      ],
+      "personality": {
+        "friendly": 92,
+        "chatty": 85,
+        "genius": 60
+      },
+      "world_sense": ["News Junkie", "Sports Sage"],
+      "secrets": "Has a hidden treasure map carved into his warhammer",
+      "sui_object_id": "0x567890abcdef1234567890abcdef1234567890ab",
+      "wallet_address": "0x1234567890abcdef1234567890abcdef12345678",
+      "transaction_digest": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890",
+      "marketplace_price": 0.02,
+      "is_listed": true,
+      "interaction_count": 512,
+      "created_at": "2024-01-22T09:20:00Z",
+      "mint_timestamp": "2024-01-22T09:20:00Z"
+    },
+    {
+      "id": "npc-004",
+      "creator_id": "user-002",
+      "name": "Cryptodragon",
+      "description": "Wise dragon obsessed with blockchain economics",
+      "avatar_url": "https://avatars.readyplayerme.com/cryptodragon.glb",
+      "animation_urls": [
+        "https://mixamo.com/api/animations/idle-dragon.fbx",
+        "https://mixamo.com/api/animations/roar-01.fbx"
+      ],
+      "personality": {
+        "friendly": 40,
+        "chatty": 60,
+        "genius": 98
+      },
+      "world_sense": ["Crypto Whisperer"],
+      "secrets": "Can predict market movements with 87% accuracy",
+      "sui_object_id": "0xcdef1234567890abcdef1234567890abcdef1234",
+      "wallet_address": "0xabcdef1234567890abcdef1234567890abcdef12",
+      "transaction_digest": "0x567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234",
+      "marketplace_price": 0.12,
+      "is_listed": true,
+      "interaction_count": 892,
+      "created_at": "2024-01-23T16:30:00Z",
+      "mint_timestamp": "2024-01-23T16:30:00Z"
+    },
+    {
+      "id": "npc-005",
+      "creator_id": "user-001",
+      "name": "Solaris",
+      "description": "Mysterious seer who reads the patterns of light",
+      "avatar_url": "https://avatars.readyplayerme.com/solaris.glb",
+      "animation_urls": [
+        "https://mixamo.com/api/animations/meditate-01.fbx",
+        "https://mixamo.com/api/animations/wave-01.fbx"
+      ],
+      "personality": {
+        "friendly": 75,
+        "chatty": 50,
+        "genius": 85
+      },
+      "world_sense": ["Weather Oracle", "News Junkie"],
+      "secrets": "Sees glimpses of possible futures in candlelight",
+      "sui_object_id": "0xef1234567890abcdef1234567890abcdef12345678",
+      "wallet_address": "0x1234567890abcdef1234567890abcdef12345678",
+      "transaction_digest": "0x234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef12",
+      "marketplace_price": null,
+      "is_listed": false,
+      "interaction_count": 278,
+      "created_at": "2024-01-24T13:00:00Z",
+      "mint_timestamp": "2024-01-24T13:00:00Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-001",
+      "user_id": "user-001",
+      "npc_id": "npc-001",
+      "messages": [
+        {
+          "sender": "user",
+          "content": "Hello Eldoria, what's your view on the recent crypto market crash?",
+          "timestamp": "2024-01-25T10:00:00Z"
+        },
+        {
+          "sender": "npc",
+          "content": "Ah, a question about the ephemeral dance of human wealth. In my millennia, I've witnessed countless rises and falls. The blockchain is but another chapter in the eternal story.",
+          "timestamp": "2024-01-25T10:00:30Z"
+        },
+        {
+          "sender": "user",
+          "content": "That's interesting. Do you have any predictions?",
+          "timestamp": "2024-01-25T10:01:00Z"
+        },
+        {
+          "sender": "npc",
+          "content": "My genius level of 95 allows me to see patterns others miss. The market follows cycles, like seasons. Winter passes, spring returns.",
+          "timestamp": "2024-01-25T10:01:45Z"
+        }
+      ],
+      "created_at": "2024-01-25T10:00:00Z"
+    },
+    {
+      "id": "conv-002",
+      "user_id": "user-002",
+      "npc_id": "npc-002",
+      "messages": [
+        {
+          "sender": "user",
+          "content": "Zyx, what's the latest in the crypto world?",
+          "timestamp": "2024-01-25T11:30:00Z"
+        },
+        {
+          "sender": "npc",
+          "content": "Exactly 42,847 transactions in the last minute. Bitcoin dominance at 47.3%. Ethereum gas at 52 gwei. Everything is calculable.",
+          "timestamp": "2024-01-25T11:30:15Z"
+        }
+      ],
+      "created_at": "2024-01-25T11:30:00Z"
+    }
+  ],
+  "leaderboard": {
+    "most_talkative": [
+      {
+        "rank": 1,
+        "npc_id": "npc-003",
+        "name": "Torvin",
+        "interaction_count": 512
+      },
+      {
+        "rank": 2,
+        "npc_id": "npc-004",
+        "name": "Cryptodragon",
+        "interaction_count": 892
+      },
+      {
+        "rank": 3,
+        "npc_id": "npc-001",
+        "name": "Eldoria",
+        "interaction_count": 342
+      }
+    ],
+    "richest_wallets": [
+      {
+        "rank": 1,
+        "npc_id": "npc-004",
+        "name": "Cryptodragon",
+        "sui_balance": "12.5"
+      },
+      {
+        "rank": 2,
+        "npc_id": "npc-003",
+        "name": "Torvin",
+        "sui_balance": "5.1"
+      },
+      {
+        "rank": 3,
+        "npc_id": "npc-001",
+        "name": "Eldoria",
+        "sui_balance": "3.8"
+      }
+    ],
+    "deadliest_bosses": [
+      {
+        "rank": 1,
+        "npc_id": "npc-004",
+        "name": "Cryptodragon",
+        "kills": 487
+      },
+      {
+        "rank": 2,
+        "npc_id": "npc-003",
+        "name": "Torvin",
+        "kills": 402
+      },
+      {
+        "rank": 3,
+        "npc_id": "npc-001",
+        "name": "Eldoria",
+        "kills": 328
+      }
+    ]
+  }
+}
