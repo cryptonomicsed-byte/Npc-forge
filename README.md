@@ -1,3 +1,6 @@
+![Version](https://img.shields.io/badge/version-v1.0-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Layer](https://img.shields.io/badge/layer-Agentic-blueviolet)
 # Mythics - NPC Forge
 
 Mint your living NPC in 19 seconds. Create fully rigged 3D avatars with RAG AI brains, on-chain wallets, memories, and personalities. Own them forever on Sui.
@@ -329,3 +332,16 @@ MIT - See LICENSE file for details
 ---
 
 **Built with 🔮 for creators who want to mint legends.**
+
+## The Agent Wallet Tooling
+
+NPC Forge provides open tooling for managing Non-Player Character (NPC) agent wallets and digital identities within the Technosis ecosystem. It simplifies the creation, configuration, and secure storage of agent-specific credentials and on-chain assets.
+
+
+---
+
+## Part of the Technosis Sovereign Ecosystem
+
+This component is an open utility for a larger architecture for creating and coordinating sovereign AI. For more information, see the [organism-core repository](https://github.com/Bino-Elgua/organism-core).
+
+Àṣẹ.
